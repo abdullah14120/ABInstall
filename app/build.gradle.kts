@@ -8,7 +8,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.amazon.venezia"
+        applicationId = "com.android.vending"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
