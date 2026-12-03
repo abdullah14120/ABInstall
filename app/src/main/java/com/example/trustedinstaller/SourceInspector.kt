@@ -12,8 +12,7 @@ object SourceInspector {
 
     // بصمة شهادة الاختبار العامة من جوجل (AOSP TestKey) لكشف التطبيقات المعاد توقيعها بشكل غير رسمي
     private const val AOSP_TEST_KEY_SHA256 =
-        "A4:0D:A8:0A:59:D1:70:CA:A9:50:CF:15:C1:8C:45:4D:47:A3:9B:26:98:9D:8B:64:0E:CD:74:5B:A7:1B:F5:DC"
-
+        "32 57 D5 99 A4 9D 2C 96 1A 47 1C A9 84 3F 59 D3 41 A4 05 88 45 83 FC 08 7D F4 23 7B 73 3B BD 6D"
     // قائمة المتاجر العالمية المعتمدة في القوائم البيضاء لخوادم الشركات
     private val KNOWN_OFFICIAL_STORES = mapOf(
         "com.android.vending" to "Google Play Store (متجر جوجل بلاي الرسمي)",
