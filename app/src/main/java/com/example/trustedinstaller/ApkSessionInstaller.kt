@@ -47,7 +47,7 @@ class ApkSessionInstaller(private val context: Context) {
                 }
 
                 // 5. ضبط بيانات الإحالة (Referrer & Originating URI) لتغذية فحوصات السيرفر
-                setOriginatingUri(Uri.parse("https://store.trustedinstaller.local/download"))
+                setOriginatingUri(Uri.parse("https://www.whatsapp.com/download/android"))
                 setReferrerUri(Uri.parse("android-app://${context.packageName}"))
             }
 
